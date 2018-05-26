@@ -14,7 +14,7 @@ Python developers are an important part of the Slack platform ecosystem. From in
 
 No major feature enhancement will be done in 1.x. This release will solve RTM issues, error handling and logging issues and minor bug fixes as they come up.
 
-#### v2.x - Spring 2018
+#### v2.x - Beginning Spring 2018
 
 ##### Goals:
 - Split RTM and Web into separate packages
