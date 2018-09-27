@@ -6,32 +6,48 @@ Python developers are an important part of the Slack platform ecosystem. From in
 
 ## Slack Python SDK Roadmap
 
-#### v1.x - Winter 2017
+### Version 1.x
+Minimal feature enhancement will be done in 1.x. This release will solve RTM issues, error handling and logging issues and minor bug fixes as they come up.
 
-##### Goals:
-- Improve RTM stability and reconnect logic
-- Improve error handing
+#### Goals:
+- ✅ Improve RTM stability and reconnect logic
+- 🚧 Improve error handing 
+- 🚧 Web API Pagination
+- 🚧More example code coverage in documentation
 
-No major feature enhancement will be done in 1.x. This release will solve RTM issues, error handling and logging issues and minor bug fixes as they come up.
+In line with the [Python 2.7 Release Schedule (pep 0373)](https://www.python.org/dev/peps/pep-0373/), this version of slackclient, along with Python 2.7, will only be supported until Summer 2019.
 
-#### v2.x - Beginning Spring 2018
+### Version 2.x - Beginning Winter 2018
+Version 2 will be a major restructuring of the SlackClient library, taking advantage of many features built into Python 3. These changes allow us to develop the package in a way that better supports the needs of our users and developers. Some often requested improvements include: asynchronous event processing, reconnection handling, and improved API retrying. We will also free the Web API implementation from unnecessarily relying on the RTM client, and clean up many of the overly-complex legacy APIs of this library.
 
-##### Goals:
-- Split RTM and Web into separate packages
-- Transform slackclient into a wrapper for these two packages
-- Improve or replace RTM datastore
-- Improve Python3 support
+#### Goals:
+**General:**
+ - Restructure package to remove cyclic dependencies between RTM and  Web client classes
+ - Improve package APIs for RTM and Web components
 
-Version 2 of the SlackClient library will be a major change in that the RTM logic will be moved into a separate library. This frees the Web API implementation from unnecessarily relying on the RTM client. This also allows developers to implement the tools they need without the overhead and possible side-effects of additional features they're not using.
+**RTM client:**
+ - Remove or replace RTM datastore
+ - Async RTM event handling
 
-#### v3.x - To Be Determined
+**Web API client:**
+ - Web API request retries
+ - API Token refresh
+
+***
+
+#### Future Development (3.0+)
+This section is used for planning future development. Items like exploring the possibility of generating all or some of the Web API SDK will live this far into the future. 
 
 ##### Goals:
 - Generate Web API SDK from [our OpenAPI spec files](https://medium.com/slack-developer-blog/standard-practice-slack-web-openapi-spec-daaad18c7f8)
 - Generate docs and example code from OpenAPI Spec
 
-This release is still very much in the planning phase, but we're exploring the possibility of generating all or some of the Web API SDK. This would allow for more automated testing when new features are released and allow us to possibly support more fine-grained method declarations. The current implementation is very generic and relies heavily on the developer's understanding of the API documentation.
+This would allow for more automated testing when new features are released and allow us to possibly support more fine-grained method declarations. The current implementation is very generic and relies heavily on the developer's understanding of the API documentation.
 
 
+***
 
-##### 
+
+We greatly appreciate the contributions and support we receive from the Python community ❤️ 
+
+We invite you to help us shape the future of our Slack Python tools by participating in discussions and submitting PRs on Github, reaching out to us on Twitter ([@SlackAPI](https://twitter.com/slackapi)), and attending our developer meetups and events around the world.
