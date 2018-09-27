@@ -15,7 +15,7 @@ Minimal feature enhancement will be done in 1.x. This release will solve RTM iss
 - 🚧 Web API Pagination
 - 🚧More example code coverage in documentation
 
-In line with the [Python 2.7 Release Schedule (pep 0373)](https://www.python.org/dev/peps/pep-0373/), this version of slackclient, along with Python 2.7, will only be supported until Summer 2019.
+⚠️ **In line with the Python 2.7 Release Schedule [(pep 0373)](https://www.python.org/dev/peps/pep-0373/), this version of slackclient, along with Python 2.7, will only be supported until Summer 2019.**
 
 ### Version 2.x - Beginning Winter 2018
 Version 2 will be a major restructuring of the SlackClient library, taking advantage of many features built into Python 3. These changes allow us to develop the package in a way that better supports the needs of our users and developers. Some often requested improvements include: asynchronous event processing, reconnection handling, and improved API retrying. We will also free the Web API implementation from unnecessarily relying on the RTM client, and clean up many of the overly-complex legacy APIs of this library.
