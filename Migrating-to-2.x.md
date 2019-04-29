@@ -1,5 +1,3 @@
-# Migrating to 2.0
-
 If you're migrating from v1.x of slackclient to v2.x, here's what you need to change to ensure your app continues working after updating.
 
 **NOTE**: We have completely rewritten this library and you should only upgrade once you have fully tested it in your development environment. If you don't wish to upgrade yet, be sure to pin your module for the Python slackclient to `1.3.1`.
