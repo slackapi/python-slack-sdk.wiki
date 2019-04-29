@@ -135,7 +135,7 @@ client.chat_postMessage(
     text='Hi!')
 ```
 
-The WebClient provides built-in methods for Slack's Web API. These methods act as helpers enabling you to focus less on how the request is constructed. Here are a few things that this mixin provides:
+The WebClient provides built-in methods for Slack's Web API. These methods act as helpers enabling you to focus less on how the request is constructed. Here are a few things that this provides:
 - Basic information about each method through the docstring.
 - Easy File Uploads: You can now pass in the location of a file and the library will handle opening and retrieving the file object to be transmitted.
 - Token type validation: This gives you better error messaging when you're attempting to consume an api method that your token doesn't have access to.
