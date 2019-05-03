@@ -62,7 +62,7 @@ Here's that same simple example app that replies "Hi <@userid>!" in a thread if 
 import slack
 
 slack_token = os.environ["SLACK_API_TOKEN"]
-rtmclient = slack.RTMClient(slack_token)
+rtmclient = slack.RTMClient(token=slack_token)
 
 @slack.RTMClient.run_on(event='message')
 def say_hello(**payload):
