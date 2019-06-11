@@ -3,7 +3,7 @@ If you're migrating from v1.x of slackclient to v2.x, here's what you need to ch
 **NOTE**: We have completely rewritten this library and you should only upgrade once you have fully tested it in your development environment. If you don't wish to upgrade yet, be sure to pin your module for the Python slackclient to `1.3.1`.
 
 ## Minimum Python versions
-slackclient v2.x requires Python 3.6 (or higher). Support for Python 2.7 will maintained in the existing slackclient v1.x.
+slackclient v2.x requires Python 3.6 (or higher). Support for Python 2.7 will be maintained in the existing slackclient v1.x.
 
 Client v1 Support Plan:
 - Python 2 Timeline: Python 2.7 will continue to be supported in the 1.x version of the client until Dec 31st, 2019. After this time we will immediately end of life our support.
