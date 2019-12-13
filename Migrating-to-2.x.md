@@ -140,3 +140,8 @@ The WebClient provides built-in methods for Slack's Web API. These methods act a
 - Easy File Uploads: You can now pass in the location of a file and the library will handle opening and retrieving the file object to be transmitted.
 - Token type validation: This gives you better error messaging when you're attempting to consume an api method that your token doesn't have access to.
 - Constructs requests using Slack's preferred HTTP methods and content-types.
+
+## Error Handling Changes:
+----
+
+In 1.x, a failed api call would return the error payload to you and have you handle the error. In 2.x, a failed api call will throw an exception. To handle this in your code, you will have to wrap api calls with a `try except` block.
