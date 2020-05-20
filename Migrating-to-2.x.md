@@ -96,6 +96,10 @@ def get_team_data(**payload):
 
 Since RTM usage has been completely redesigned please see the [README](#basic-usage-of-the-rtm-client) for a full breakdown of how to implement it.
 
+For new projects, we recommend using [Events API](https://api.slack.com/events). This package `slackclient` v2 doesn't have any supports for Events API but you can try https://github.com/slackapi/python-slack-events-api that works as an enhancement of Flask web framework.
+
+In the near future, we'll be providing better supports for Events API in the official SDK.
+
 ## Web Client API Changes:
 ---
 **Token refresh removed**: 
